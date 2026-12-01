@@ -8,13 +8,7 @@ No build step, no bundler, no backend: one `index.html` plus [three.js r128](htt
 27.33°N 68.14°E  ·  9 km × 6 km terrain  ·  origin = site centre
 ```
 
-## Quick start
 
-```bash
-# any static server works; opening index.html directly also works
-python3 -m http.server 8000
-# → http://localhost:8000
-```
 
 Requires a WebGL-capable browser (Chrome, Edge, Firefox, Safari) and internet access on first load for the three.js CDN script. To run fully offline, download `three.min.js` (r128), place it next to `index.html`, and change the `<script src>` tag.
 
@@ -89,6 +83,4 @@ Please respect the imagery provider's licence and attribution requirements for w
 
 HTML5 · JavaScript (ES2015+, no dependencies beyond three.js r128) · WebGL via three.js · Canvas 2D
 
-## Licence
 
-Add your preferred licence here (e.g. MIT). three.js is MIT-licensed.
