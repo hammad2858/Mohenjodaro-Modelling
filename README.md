@@ -1,4 +1,4 @@
-# Mohenjo-daro & the Indus — 3D
+# Mohenjo-daro & the Indus 3D
 
 An interactive, single-file WebGL model of the Bronze Age city of **Mohenjo-daro** (Larkana District, Sindh, Pakistan) and its surrounding **Indus floodplain**, with a satellite-imagery drape on the terrain.
 
